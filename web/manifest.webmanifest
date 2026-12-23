@@ -1,0 +1,8 @@
+{
+  "name": "Collaborative Whiteboard PWA",
+  "short_name": "Whiteboard",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#7f52ff"
+}
